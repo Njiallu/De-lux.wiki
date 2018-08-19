@@ -3,7 +3,7 @@
 ### [Modes](#2-modes)
 1. #### [Floating](#1-floating)
 2. #### [Tiled](#2-tiled)
-### [Bindings](#bindings)
+### [Bindings](#bindings-1)
 ### [Configuation](#configuration-file)
 ---
 
