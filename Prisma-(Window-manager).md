@@ -1,8 +1,8 @@
 <h1 align=center>Prisma</h1>
 
 ### [Modes](#2-modes)
-1. #### [Floating](#floating)
-2. #### [Tiled](#tiled)
+1. #### [Floating](#1-floating)
+2. #### [Tiled](#2-tiled)
 ### [Bindings](#bindings)
 ### [Configuation](#configuration-file)
 ---
